@@ -1,0 +1,3 @@
+from birthday_mailer import send_today_birthday_emails
+
+print(send_today_birthday_emails())
